@@ -66,3 +66,23 @@ Below are the specifications for some of the servers used at the [https://www.do
 | 4x1TB (configured as a RAID)
 | As this is the backup server, it does not need require high specifications. It does however need a large amount of storage space.
 |}
+
+= Required Information =
+* How many servers do you require?
+* What server roles (eg. Proxy, Website, Email) do you want?
+* What network layout are you using? (Take a look at [[Installation: Suggested Network Layout|our suggestions]]).
+* Server IP addresses, the gateway address, network mask, server names and server domain names.
+* Domain Name of the school (eg. www.myschool.county.sch.uk)
+* Mail Domain of the School (eg. mail.myschool.county.sch.uk)
+* External DNS address (You should be able to get this from your ISP)
+
+== Testing Karoshi ==
+If you want to test Karoshi before using installing it on your school network, please use a separate test network. If this isn't possible, try setting up a [https://www.virtualbox.org/manual/ch06.html virtual network] within [https://www.virtualbox.org/ VirtualBox].
+
+Alternatively, you can setup Karoshi on a test server within your school's network, as long as you disable Karoshi's DHCP server.
+
+= What To Do Before Installing =
+# Download the latest ISO for Karoshi. This image will usually be around 1GB.
+# Burn the image to a CD or DVD
+# '''Backup any files on the machine you plan to install Karoshi on, otherwise they *will* be deleted'''
+# Setup the server to boot from CD in the BIOS/EFI settings. If you are unsure how to do this, please consult the manual of your server's motherboard.
