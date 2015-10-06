@@ -19,15 +19,31 @@
 |-
 | [[Installation: Extra Servers|Installing Extra Servers]]
 | [[Management: Clients|Clients]]
-|
+| <!-- Empty FAQ spot -->
 |-
 | [[Installation: Setting Up Web Management|Setting Up Web Management]]
 | [[Management: Infrastructure|Infrastructure]]
-|
+| <!-- Empty FAQ spot -->
 |-
 | [[Installation: Adding Server Roles|Adding Server Roles/Modules]]
 | [[Management: Printers|Printers]]
-|
+| <!-- Empty FAQ spot -->
+|-
+| <!-- Empty installation spot -->
+| [[Management: Files|Files]]
+| <!-- Empty FAQ spot -->
+|-
+| <!-- Empty installation spot -->
+| [[Management: Email|Email]]
+| <!-- Empty FAQ spot -->
+|-
+| <!-- Empty installation spot -->
+| [[Management: Internet|Internet]]
+| <!-- Empty FAQ spot -->
+|-
+| <!-- Empty installation spot -->
+| [[Management: Web Server|Web Server]]
+| <!-- Empty FAQ spot -->
 |}
 
 == Developer Documentation ==
