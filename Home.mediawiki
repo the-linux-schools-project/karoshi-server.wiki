@@ -1,6 +1,6 @@
 = Karoshi Server Documentation =
 == User Documentation ==
-{| <!-- The really long &nbsp; lines are to force Github to space the tables nicely :P -->
+{|
 ! Installation
 ! Management
 ! FAQ
@@ -10,18 +10,18 @@
 | [[FAQ: Applying Patches|Applying Patches]]
 |-
 | [[Installation: Suggested Network Layout|Suggested Network Layout]]
-| [[Management: Users and Groups|Users and Groups]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+| [[Management: Users and Groups|Users and Groups]]
 | [[FAQ: Glossary|Glossary]]
 |-
 | [[Installation: Main Server|Installing Main Server]]
 | [[Management: Servers|Servers]]
-| [[FAQ: Suggested Server Configurations|Suggested Server Configurations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+| [[FAQ: Suggested Server Configurations|Suggested Server Configurations]]
 |-
 | [[Installation: Extra Servers|Installing Extra Servers]]
 | [[Management: Clients|Clients]]
 |
 |-
-| [[Installation: Setting Up Web Management|Setting Up Web Management]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+| [[Installation: Setting Up Web Management|Setting Up Web Management]]
 | [[Management: Infrastructure|Infrastructure]]
 |
 |-
