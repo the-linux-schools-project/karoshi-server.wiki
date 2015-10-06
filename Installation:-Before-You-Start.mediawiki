@@ -86,3 +86,4 @@ Alternatively, you can setup Karoshi on a test server within your school's netwo
 # Burn the image to a CD or DVD
 # '''Backup any files on the machine you plan to install Karoshi on, otherwise they *will* be deleted'''
 # Setup the server to boot from CD in the BIOS/EFI settings. If you are unsure how to do this, please consult the manual of your server's motherboard.
+# You are now ready to install. See the [[Installation: Main Server|installation instructions for the main server]] for more information.
