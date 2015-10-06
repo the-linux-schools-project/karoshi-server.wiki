@@ -1,0 +1,34 @@
+= Karoshi Server Documentation =
+== User Documentation ==
+{| <!-- The really long &nbsp; lines are to force Github to space the tables nicely :P -->
+! Installation
+! Management
+! FAQ
+|-
+| [[Installation: Before You Start|Before You Start]]
+| [[Management: General|General]]
+| [[FAQ: Applying Patches|Applying Patches]]
+|-
+| [[Installation: Suggested Network Layout|Suggested Network Layout]]
+| [[Management: Users and Groups|Users and Groups]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+| [[FAQ: Glossary|Glossary]]
+|-
+| [[Installation: Main Server|Installing Main Server]]
+| [[Management: Servers|Servers]]
+| [[FAQ: Suggested Server Configurations|Suggested Server Configurations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+|-
+| [[Installation: Extra Servers|Installing Extra Servers]]
+| [[Management: Clients|Clients]]
+|
+|-
+| [[Installation: Setting Up Web Management|Setting Up Web Management]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+| [[Management: Infrastructure|Infrastructure]]
+|
+|-
+| [[Installation: Adding Server Roles|Adding Server Roles/Modules]]
+| [[Management: Printers|Printers]]
+|
+|}
+
+== Developer Documentation ==
+[[LDAP Database Structure]]
