@@ -1,0 +1,68 @@
+= System Requirements =
+These are the minimum recommended requirements for running the server, however your choice of hardware should reflect the amount of users you expect to have. Smaller schools may be able to assign all roles to a single server, whereas larger schools may wish to distribute the load across many.
+
+{|
+! Server Role
+! CPU
+! RAM
+! Storage
+! Explanation
+|-
+| Main Server
+| 64-bit, 4 cores
+| 4GB
+| 250GB for OS, 1TB for user directories (/home)
+| Larger hard drives will allow for greater storage space for users. Larger schools will need additional RAM to handle the increased user load.
+|-
+| Additional Domain Controller
+| As above
+| As above
+| As above
+| This server should be a similar specification to your main server. If you have lots of users, it'll help with balancing the load on your network.
+|-
+| Print Server
+| 64-bit
+| 2GB
+| 250GB
+| If you wish to run your print server separately from the main server, it does not require a  machine with high specifications.
+|-
+| Monitoring Server
+| 64-bit
+| 2GB
+| 250GB
+| A monitoring server provides alerts for any failures on your network. This server can run on any spare machine you have, so long as it can run a 64 bit operating system.
+|}
+
+== Real World Example ==
+Below are the specifications for some of the servers used at the [https://www.dovergramboys.kent.sch.uk/dgsbws/ Dover Grammar School for Boys (DGBS)].
+{|
+! Server Role
+! CPU
+! RAM
+! Storage
+! Explanation
+|-
+| Main Server
+| AMD FX-8320, 8 cores, 3.5GHz
+| 32GB
+| 250GB for OS, 5x3TB for user directories (configured as a ZFS array)
+|
+|-
+| Additional Domain Controller
+| AMD A6-3670, 4 cores, 2.7GHz
+| 16GB
+| 250GB for OS, 5x1TB for user directories
+| This machine is slightly older than the main server, hence the reduced RAM and storage space.
+|-
+| Moodle Server
+| AMD Phenom II X6 1100T, 6 cores, 3.3GHz
+| 16GB
+| 4x1TB for Moodle
+| This machine is only used with the Moodle server role. This server has more storage space than is necessary.
+|-
+| Backup Server
+| AMD Athlon 64 X2 4400+, 2 cores, 2.3GHz
+| 4GB
+| 4x1TB (configured as a RAID)
+| As this is the backup server, it does not need require high specifications. It does however need a large amount of storage space.
+|}
